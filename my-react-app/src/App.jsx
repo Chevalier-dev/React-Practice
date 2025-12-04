@@ -1,8 +1,12 @@
-import Card from "./Card"
+import Student from "./Students/Student"
 
 function App() {
   return (
-    <div><Card /></div>
+    <div>
+      <Student name="Oggy" age={35} hasHouse={true}/>
+      <Student name="Jack" age={39} hasHouse={false}/>
+    
+    </div>
   )
 }
 
