@@ -1,11 +1,11 @@
-import Student from "./Students/Student"
+import UserGreeting from "./UserGreetings/UserGreeting"
 
 function App() {
   return (
     <div>
-      <Student name="Oggy" age={35} hasHouse={true}/>
-      <Student name="Jack" age={39} hasHouse={false}/>
-    
+      <UserGreeting name="Oggy" age={35} hasHouse={true} isLoggedIn={true}/>
+      <UserGreeting name="Jack" age={39} hasHouse={false} isLoggedIn={true}/>
+      
     </div>
   )
 }
