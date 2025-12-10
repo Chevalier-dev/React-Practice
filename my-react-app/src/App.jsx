@@ -1,9 +1,7 @@
-import Card from "./Card"
+import MyComponent from "./MyComponent";
 
 function App() {
-  return (
-    <div><Card /></div>
-  )
+  return <MyComponent />;
 }
 
-export default App
+export default App;
