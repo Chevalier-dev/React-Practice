@@ -1,7 +1,15 @@
-import MyComponent from "./MyComponent";
+import DigitalClock from "./DigitalClock";
 
 function App() {
-  return <MyComponent />;
+  return (
+    <>
+      <DigitalClock />
+      <DigitalClock />
+      <DigitalClock />
+      <DigitalClock />
+      <DigitalClock />
+    </>
+  );
 }
 
 export default App;
